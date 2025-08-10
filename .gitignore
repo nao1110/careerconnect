@@ -1,0 +1,26 @@
+# データベース接続情報（本番環境用は除外）
+db_sakura.php
+
+# 一時ファイル
+*.tmp
+*.log
+
+# システムファイル
+.DS_Store
+Thumbs.db
+
+# エディタファイル
+*.swp
+*.swo
+*~
+
+# バックアップファイル
+*.bak
+*.backup
+
+# テスト用ファイル（本番環境には不要）
+debug_*.php
+connection_test_*.php
+
+# ローカル設定ファイル
+config.local.php
